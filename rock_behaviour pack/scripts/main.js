@@ -1,52 +1,50 @@
-import { world, system } from "@minecraft/server";
+import { world, system, EquipmentSlot } from "@minecraft/server";
+import { ActionFormData } from "@minecraft/server-ui";
 
-const activeSessions = new Map();
-
-world.afterEvents.itemUse.subscribe((event) => {
-    const player = event.source;
-    const item = event.itemStack;
-
-    // Detect if they right-clicked the portable item
-    if (item.typeId === "rock:craftingrock") {
-        const dimension = player.dimension;
-        
-        // Target coordinates right where the player is currently standing
-        const blockX = Math.floor(player.location.x);
-        const blockY = Math.floor(player.location.y);
-        const blockZ = Math.floor(player.location.z);
-        
-        // Cache the original world block (e.g. air, grass, stone)
-        const originalBlock = dimension.getBlock({ x: blockX, y: blockY, z: blockZ });
-        const originalTypeId = originalBlock ? originalBlock.typeId : "minecraft:air";
-
-        // 1. Force-place your CUSTOM INVISIBLE CRAFTING BLOCK right at their feet
-        player.runCommandAsync(`setblock ${blockX} ${blockY} ${blockZ} rock:ghost_table`);
-
-        // 2. Open the real 3x3 UI instantly
-        system.runTimeout(() => {
-            player.runCommandAsync(`interact @s ${blockX} ${blockY} ${blockZ}`);
-            
-            // Log the session parameters for the cleanup loop
-            activeSessions.set(player.id, {
-                x: blockX, y: blockY, z: blockZ,
-                restoreType: originalTypeId
-            });
-        }, 1);
-    }
+const ELEMENTS = [
+  { id:"fire", name:"Fire", desc:"Strength and fire resistance.", effects:[["strength",0],["fire_resistance",0]] },
+  { id:"water", name:"Water", desc:"Water breathing and faster swimming.", effects:[["water_breathing",0],["dolphins_grace",0]] },
+  { id:"air", name:"Air", desc:"Slow falling and speed.", effects:[["slow_falling",0],["speed",0]] },
+  { id:"lightning", name:"Lightning", desc:"Quick movement and haste.", effects:[["speed",1],["haste",0]] },
+  { id:"earth", name:"Earth", desc:"Extra protection and strength.", effects:[["resistance",0],["strength",0]] },
+  { id:"ice", name:"Ice", desc:"Protection and swift movement.", effects:[["resistance",0],["speed",0]] },
+  { id:"nature", name:"Nature", desc:"Regeneration and improved health.", effects:[["regeneration",0],["health_boost",0]] },
+  { id:"healing", name:"Healing", desc:"Regeneration and fire resistance.", effects:[["regeneration",1],["fire_resistance",0]] }
+];
+const GEM_EFFECTS = {
+ "rock:fire_rock":[["fire_resistance",0]], "rock:waterrock":[["water_breathing",0]],
+ "rock:airrock":[["slow_falling",0]], "rock:speedrock":[["speed",0]],
+ "rock:earth_gem":[["resistance",0]], "rock:ice_gem":[["speed",0]],
+ "rock:nature_gem":[["regeneration",0]], "rock:healing_rock":[["regeneration",0]],
+ "rock:lavarock":[["fire_resistance",0]]
+};
+function apply(player,effects,duration=100){
+ for(const [effect,amplifier] of effects){try{player.addEffect(effect,duration,{amplifier,showParticles:false});}catch{}}
+}
+async function choose(player){
+ const form=new ActionFormData().title("Choose Your Element").body("Your choice is permanent in this world. Choose your element:");
+ for(const element of ELEMENTS) form.button(element.name+"\n"+element.desc);
+ try{
+  const result=await form.show(player);
+  if(result.canceled||result.selection===undefined){system.runTimeout(()=>choose(player),40);return;}
+  const chosen=ELEMENTS[result.selection]; if(!chosen)return;
+  player.addTag("elemental:chosen"); player.addTag("elemental:"+chosen.id);
+  player.sendMessage("§bYour element is "+chosen.name+"! Your powers are active.");
+  apply(player,chosen.effects,200);
+ }catch{system.runTimeout(()=>choose(player),40);}
+}
+world.afterEvents.playerSpawn.subscribe(({player,initialSpawn})=>{
+ if(!initialSpawn||player.hasTag("elemental:chosen"))return;
+ system.runTimeout(()=>{if(!player.hasTag("elemental:chosen"))choose(player);},30);
 });
-
-// The Constant Cleanup Core
-system.runInterval(() => {
-    for (const [playerId, data] of activeSessions.entries()) {
-        const player = world.getAllPlayers().find(p => p.id === playerId);
-        
-        // If they walk away or close the overlay screen menu, wipe the dummy block instantly
-        if (!player || Math.abs(player.location.x - data.x) > 1.2 || Math.abs(player.location.z - data.z) > 1.2) {
-            const dimension = player ? player.dimension : world.getDimension("overworld");
-            
-            // Restore the original map block profile seamlessly
-            dimension.runCommandAsync(`setblock ${data.x} ${data.y} ${data.z} ${data.restoreType}`);
-            activeSessions.delete(playerId);
-        }
-    }
-}, 1); // Runs 20 times every second for instant block removal
+system.runInterval(()=>{
+ for(const player of world.getAllPlayers()){
+  const chosen=ELEMENTS.find(e=>player.hasTag("elemental:"+e.id));
+  if(chosen)apply(player,chosen.effects,80);
+  try{
+   const offhand=player.getComponent("minecraft:equippable")?.getEquipment(EquipmentSlot.Offhand);
+   const powers=offhand?GEM_EFFECTS[offhand.typeId]:undefined;
+   if(powers)apply(player,powers,80);
+  }catch{}
+ }
+},40);
