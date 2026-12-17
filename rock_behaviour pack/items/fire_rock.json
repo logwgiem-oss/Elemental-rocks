@@ -10,6 +10,7 @@
     "components": {
       "minecraft:glint": true,
       "minecraft:hand_equipped": true,
+      "minecraft:allow_off_hand": true,
       "minecraft:block_placer": {
         "block": "minecraft:fire",
         "use_on": []

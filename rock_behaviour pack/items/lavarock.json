@@ -9,6 +9,7 @@
     },
     "components": {
       "minecraft:hand_equipped": true,
+      "minecraft:allow_off_hand": true,
       "minecraft:rarity": "uncommon",
       "minecraft:block_placer": {
         "block": "minecraft:lava",
