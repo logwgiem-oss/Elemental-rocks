@@ -42,13 +42,13 @@
       "textures": "textures/items/elemental_boots"
     },
     "earth_gem": {
-      "textures": "textures/items/rock"
+      "textures": "textures/items/earth_gem"
     },
     "ice_gem": {
       "textures": "textures/items/ice_gem"
     },
     "nature_gem": {
-      "textures": "textures/items/healing_rock"
+      "textures": "textures/items/nature_gem"
     }
   }
 }
