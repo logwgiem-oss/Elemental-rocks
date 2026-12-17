@@ -36,32 +36,32 @@
     },
     "rock_fireore": {
       "textures": [
-        "textures/blocks/fireore_ore"
+        "textures/blocks/fire_ore"
       ]
     },
     "rock_waterore": {
       "textures": [
-        "textures/blocks/waterore_ore"
+        "textures/blocks/water_ore"
       ]
     },
     "rock_airore": {
       "textures": [
-        "textures/blocks/airore_ore"
+        "textures/blocks/air_ore"
       ]
     },
     "rock_earthore": {
       "textures": [
-        "textures/blocks/earthore_ore"
+        "textures/blocks/earth_ore"
       ]
     },
     "rock_iceore": {
       "textures": [
-        "textures/blocks/iceore_ore"
+        "textures/blocks/ice_ore"
       ]
     },
     "rock_natureore": {
       "textures": [
-        "textures/blocks/natureore_ore"
+        "textures/blocks/nature_ore"
       ]
     }
   }
