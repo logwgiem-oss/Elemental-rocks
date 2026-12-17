@@ -6,62 +6,62 @@
   "texture_data": {
     "rock_speedore_up": {
       "textures": [
-        "textures/blocks/lightning"
+        "textures/blocks/lightning_gem"
       ]
     },
     "rock_speedore_down": {
       "textures": [
-        "textures/blocks/lightning"
+        "textures/blocks/lightning_gem"
       ]
     },
     "rock_speedore_south": {
       "textures": [
-        "textures/blocks/lightiningrock"
+        "textures/blocks/lightning_gem"
       ]
     },
     "rock_speedore_north": {
       "textures": [
-        "textures/blocks/lightiningrock"
+        "textures/blocks/lightning_gem"
       ]
     },
     "rock_speedore_west": {
       "textures": [
-        "textures/blocks/lightiningrock"
+        "textures/blocks/lightning_gem"
       ]
     },
     "rock_speedore_east": {
       "textures": [
-        "textures/blocks/lightiningrock"
+        "textures/blocks/lightning_gem"
       ]
     },
     "rock_fireore": {
       "textures": [
-        "textures/blocks/fire"
+        "textures/blocks/fire_gem"
       ]
     },
     "rock_waterore": {
       "textures": [
-        "textures/blocks/lightiningrock"
+        "textures/blocks/water_gem"
       ]
     },
     "rock_airore": {
       "textures": [
-        "textures/blocks/lightning"
+        "textures/blocks/air_gem"
       ]
     },
     "rock_earthore": {
       "textures": [
-        "textures/blocks/earth_ore"
+        "textures/blocks/earth_gem"
       ]
     },
     "rock_iceore": {
       "textures": [
-        "textures/blocks/ice_ore"
+        "textures/blocks/ice_gem"
       ]
     },
     "rock_natureore": {
       "textures": [
-        "textures/blocks/nature_ore"
+        "textures/blocks/nature_gem"
       ]
     }
   }

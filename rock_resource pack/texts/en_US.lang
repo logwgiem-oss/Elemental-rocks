@@ -24,3 +24,10 @@ tile.rock:natureore.name=Nature Gem Ore
 item.rock:earth_gem=Earth Gem
 item.rock:ice_gem=Ice Gem
 item.rock:nature_gem=Nature Gem
+
+tile.rock:earthore.name=Earth Gem Ore
+tile.rock:iceore.name=Ice Gem Ore
+tile.rock:natureore.name=Nature Gem Ore
+item.rock:earth_gem=Earth Gem
+item.rock:ice_gem=Ice Gem
+item.rock:nature_gem=Nature Gem
