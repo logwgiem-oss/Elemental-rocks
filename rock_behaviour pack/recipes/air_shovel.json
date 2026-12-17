@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:air_shovel_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " M ",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "M": {
+        "item": "rock:airrock"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "rock:air_shovel",
+      "count": 1
+    }
+  }
+}

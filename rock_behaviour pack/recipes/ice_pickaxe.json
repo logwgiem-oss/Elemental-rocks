@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:ice_pickaxe_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MMM",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "M": {
+        "item": "rock:ice_gem"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "rock:ice_pickaxe",
+      "count": 1
+    }
+  }
+}

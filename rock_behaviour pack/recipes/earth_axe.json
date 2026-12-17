@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:earth_axe_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MM ",
+      "MS ",
+      " S "
+    ],
+    "key": {
+      "M": {
+        "item": "rock:earth_gem"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "rock:earth_axe",
+      "count": 1
+    }
+  }
+}

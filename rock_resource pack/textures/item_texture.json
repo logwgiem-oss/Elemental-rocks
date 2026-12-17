@@ -49,6 +49,111 @@
     },
     "nature_gem": {
       "textures": "textures/items/nature_gem"
+    },
+    "rock_fire_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_fire_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_fire_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_fire_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_fire_hoe": {
+      "textures": "textures/items/diamond_hoe"
+    },
+    "rock_water_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_water_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_water_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_water_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_water_hoe": {
+      "textures": "textures/items/diamond_hoe"
+    },
+    "rock_air_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_air_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_air_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_air_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_air_hoe": {
+      "textures": "textures/items/diamond_hoe"
+    },
+    "rock_lightning_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_lightning_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_lightning_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_lightning_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_lightning_hoe": {
+      "textures": "textures/items/diamond_hoe"
+    },
+    "rock_earth_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_earth_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_earth_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_earth_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_earth_hoe": {
+      "textures": "textures/items/diamond_hoe"
+    },
+    "rock_ice_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_ice_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_ice_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_ice_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_ice_hoe": {
+      "textures": "textures/items/diamond_hoe"
+    },
+    "rock_nature_sword": {
+      "textures": "textures/items/diamond_sword"
+    },
+    "rock_nature_pickaxe": {
+      "textures": "textures/items/diamond_pickaxe"
+    },
+    "rock_nature_axe": {
+      "textures": "textures/items/diamond_axe"
+    },
+    "rock_nature_shovel": {
+      "textures": "textures/items/diamond_shovel"
+    },
+    "rock_nature_hoe": {
+      "textures": "textures/items/diamond_hoe"
     }
   }
 }

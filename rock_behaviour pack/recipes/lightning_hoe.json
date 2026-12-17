@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:lightning_hoe_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MM ",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "M": {
+        "item": "rock:speedrock"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "rock:lightning_hoe",
+      "count": 1
+    }
+  }
+}

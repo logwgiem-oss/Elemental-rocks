@@ -6,62 +6,62 @@
   "texture_data": {
     "rock_speedore_up": {
       "textures": [
-        "textures/blocks/lightning_ore"
+        "textures/blocks/redstone_ore"
       ]
     },
     "rock_speedore_down": {
       "textures": [
-        "textures/blocks/lightning_ore"
+        "textures/blocks/redstone_ore"
       ]
     },
     "rock_speedore_south": {
       "textures": [
-        "textures/blocks/lightning_ore"
+        "textures/blocks/redstone_ore"
       ]
     },
     "rock_speedore_north": {
       "textures": [
-        "textures/blocks/lightning_ore"
+        "textures/blocks/redstone_ore"
       ]
     },
     "rock_speedore_west": {
       "textures": [
-        "textures/blocks/lightning_ore"
+        "textures/blocks/redstone_ore"
       ]
     },
     "rock_speedore_east": {
       "textures": [
-        "textures/blocks/lightning_ore"
+        "textures/blocks/redstone_ore"
       ]
     },
     "rock_fireore": {
       "textures": [
-        "textures/blocks/fire_ore"
+        "textures/blocks/nether_gold_ore"
       ]
     },
     "rock_waterore": {
       "textures": [
-        "textures/blocks/water_ore"
+        "textures/blocks/lapis_ore"
       ]
     },
     "rock_airore": {
       "textures": [
-        "textures/blocks/air_ore"
+        "textures/blocks/quartz_ore"
       ]
     },
     "rock_earthore": {
       "textures": [
-        "textures/blocks/earth_ore"
+        "textures/blocks/iron_ore"
       ]
     },
     "rock_iceore": {
       "textures": [
-        "textures/blocks/ice_ore"
+        "textures/blocks/diamond_ore"
       ]
     },
     "rock_natureore": {
       "textures": [
-        "textures/blocks/nature_ore"
+        "textures/blocks/emerald_ore"
       ]
     }
   }
