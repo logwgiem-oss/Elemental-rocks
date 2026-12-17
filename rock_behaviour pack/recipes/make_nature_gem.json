@@ -8,13 +8,16 @@
       "crafting_table"
     ],
     "pattern": [
-      " C ",
-      "C C",
-      " C "
+      " A ",
+      "AEA",
+      " A "
     ],
     "key": {
-      "C": {
-        "item": "rock:nature_gem"
+      "A": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "E": {
+        "item": "minecraft:emerald"
       }
     },
     "result": {
