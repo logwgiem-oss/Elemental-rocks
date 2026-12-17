@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rock:water_gem",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": "water_gem",
+      "minecraft:allow_off_hand": true,
+      "minecraft:hand_equipped": true,
+      "minecraft:rarity": "rare"
+    }
+  }
+}
