@@ -3,50 +3,30 @@
   "header": {
     "description": "Elemental Rocks behavior pack",
     "name": "ROCK",
-    "uuid": "9a1f3094-3126-3740-b5db-d4d13c8018ac",
-    "version": [
-      1,
-      2,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      21,
-      90
-    ]
+    "uuid": "4f6b2c91-8d73-4a5e-b219-6c0f8e3d7a42",
+    "version": [1, 2, 1],
+    "min_engine_version": [1, 21, 90]
   },
   "modules": [
     {
       "description": "",
       "type": "data",
-      "uuid": "7a97b80a-9861-32d3-affb-4241fcbb55ea",
-      "version": [
-        1,
-        2,
-        0
-      ]
+      "uuid": "a83d1e57-6c29-4f04-9b72-1d5e8a3c6f90",
+      "version": [1, 2, 1]
     },
     {
       "description": "Element selection and powers",
       "type": "script",
       "language": "javascript",
-      "uuid": "2c2f4e5d-6f70-4a81-9b2c-3d4e5f607182",
-      "version": [
-        1,
-        0,
-        0
-      ],
+      "uuid": "c17e5a82-3b64-4d09-a6f1-9e2c7b5d8043",
+      "version": [1, 0, 1],
       "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
     {
-      "uuid": "d0ba0b88-9bd4-37f1-a730-db79cfbbc194",
-      "version": [
-        1,
-        0,
-        0
-      ]
+      "uuid": "e2957b31-4c86-42d0-8f19-5a3e7c1b6d04",
+      "version": [1, 1, 1]
     },
     {
       "module_name": "@minecraft/server",
@@ -58,9 +38,7 @@
     }
   ],
   "metadata": {
-    "authors": [
-      "MCreator"
-    ],
+    "authors": ["MCreator"],
     "url": "https://mcreator.net"
   }
 }

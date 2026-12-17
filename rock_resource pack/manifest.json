@@ -3,34 +3,20 @@
   "header": {
     "description": "Elemental Rocks resource pack",
     "name": "ROCK",
-    "uuid": "d0ba0b88-9bd4-37f1-a730-db79cfbbc194",
-    "version": [
-      1,
-      1,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      21,
-      90
-    ]
+    "uuid": "e2957b31-4c86-42d0-8f19-5a3e7c1b6d04",
+    "version": [1, 1, 1],
+    "min_engine_version": [1, 21, 90]
   },
   "modules": [
     {
       "description": "",
       "type": "resources",
-      "uuid": "7e6f2f6a-acae-3c8b-9c3e-c60aeedc2b0e",
-      "version": [
-        1,
-        1,
-        0
-      ]
+      "uuid": "b64f9a20-7d31-4e85-9c02-3f6a1b8d5e74",
+      "version": [1, 1, 1]
     }
   ],
   "metadata": {
-    "authors": [
-      "MCreator"
-    ],
+    "authors": ["MCreator"],
     "url": "https://mcreator.net"
   }
 }
