@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "rock:speedrocksmelt"
+    },
+    "groups": [
+      "rock"
+    ],
+    "tags": [
+      "furnace"
+    ],
+    "input": {
+      "item": "rock:speedingot"
+    },
+    "output": {
+      "item": "rock:speedrock"
+    }
+  }
+}

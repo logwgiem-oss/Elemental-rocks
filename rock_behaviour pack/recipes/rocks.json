@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:rocks"
+    },
+    "groups": [
+      "rock"
+    ],
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "a"
+    ],
+    "key": {
+      "a": {
+        "item": "minecraft:cobblestone"
+      }
+    },
+    "result": {
+      "item": "rock:rock",
+      "count": 4
+    }
+  }
+}

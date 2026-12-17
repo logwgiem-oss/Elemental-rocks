@@ -1,0 +1,31 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:make_healingrock"
+    },
+    "groups": [
+      "rocks"
+    ],
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " a ",
+      "aba",
+      " a "
+    ],
+    "key": {
+      "a": {
+        "item": "minecraft:redstone"
+      },
+      "b": {
+        "item": "rock:rock"
+      }
+    },
+    "result": {
+      "item": "rock:healing_rock",
+      "count": 4
+    }
+  }
+}

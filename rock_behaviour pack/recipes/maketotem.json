@@ -1,0 +1,34 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:maketotem"
+    },
+    "groups": [
+      "rock"
+    ],
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " a ",
+      "aba",
+      " c "
+    ],
+    "key": {
+      "a": {
+        "item": "minecraft:gold_ingot"
+      },
+      "b": {
+        "item": "rock:healing_rock"
+      },
+      "c": {
+        "item": "minecraft:gold_block"
+      }
+    },
+    "result": {
+      "item": "minecraft:totem_of_undying",
+      "count": 1
+    }
+  }
+}

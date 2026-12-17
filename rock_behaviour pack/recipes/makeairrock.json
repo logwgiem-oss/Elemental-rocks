@@ -1,0 +1,33 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:makeairrock"
+    },
+    "groups": [
+      "rock"
+    ],
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ab ",
+      " c "
+    ],
+    "key": {
+      "a": {
+        "item": "minecraft:string"
+      },
+      "b": {
+        "item": "rock:rock"
+      },
+      "c": {
+        "item": "minecraft:feather"
+      }
+    },
+    "result": {
+      "item": "rock:airrock",
+      "count": 1
+    }
+  }
+}
