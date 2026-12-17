@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rock:speedrock",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:glint": true,
+      "minecraft:hand_equipped": true,
+      "minecraft:stacked_by_data": true,
+      "minecraft:rarity": "rare",
+      "minecraft:icon": "speedrock",
+      "minecraft:allow_off_hand": true,
+      "minecraft:use_animation": "none"
+    }
+  }
+}

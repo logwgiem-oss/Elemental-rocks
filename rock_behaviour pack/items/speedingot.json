@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rock:speedingot",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:glint": true,
+      "minecraft:allow_off_hand": true,
+      "minecraft:hand_equipped": true,
+      "minecraft:stacked_by_data": true,
+      "minecraft:rarity": "rare",
+      "minecraft:fuel": {
+        "duration": 0.3
+      },
+      "minecraft:icon": "speedingot"
+    }
+  }
+}

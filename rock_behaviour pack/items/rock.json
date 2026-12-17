@@ -1,0 +1,44 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rock:rock",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:hand_equipped": true,
+      "minecraft:stacked_by_data": true,
+      "minecraft:rarity": "uncommon",
+      "minecraft:durability": {
+        "max_durability": 1
+      },
+      "minecraft:max_stack_size": 12,
+      "minecraft:damage": 3,
+      "minecraft:projectile": {
+        "projectile_entity": "snowball"
+      },
+        "minecraft:throwable": {
+        	"do_draw_animation": true,
+        	"max_draw_duration": 0.0
+        },
+      "minecraft:use_modifiers": {
+        "use_duration": 0,
+        "movement_modifier": 0.35
+      },
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation_modifier": 0.3,
+        "can_always_eat": true
+      },
+      "minecraft:use_animation": "bow",
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_food"
+        ]
+      },
+      "minecraft:icon": "rock"
+    }
+  }
+}
