@@ -1,0 +1,14 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "rock:iceore_feature"
+    },
+    "count": 3,
+    "places_block": "rock:iceore",
+    "may_replace": [
+      "minecraft:stone",
+      "minecraft:deepslate"
+    ]
+  }
+}
