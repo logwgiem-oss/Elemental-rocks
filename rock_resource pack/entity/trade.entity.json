@@ -1,0 +1,49 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rock:trade",
+      "textures": {
+        "default": "textures/entities/villager.png",
+        "farmer": "textures/entities/villager.png",
+        "librarian": "textures/entities/villager.png",
+        "priest": "textures/entities/villager.png",
+        "smith": "textures/entities/villager.png",
+        "butcher": "textures/entities/villager.png"
+      },
+      "spawn_egg": {
+        "base_color": "#ffffff",
+        "overlay_color": "#ffffff"
+      },
+      "materials": {
+        "default": "villager"
+      },
+      "geometry": {
+        "default": "geometry.villager"
+      },
+      "scripts": {
+        "scale": "0.9375"
+      },
+      "animations": {
+        "general": "animation.villager.general.v1.0",
+        "look_at_target": "animation.common.look_at_target",
+        "move": "animation.villager.move",
+        "baby_transform": "animation.villager.baby_transform"
+      },
+      "animation_controllers": [
+        {
+          "general": "controller.animation.villager.general"
+        },
+        {
+          "move": "controller.animation.villager.move"
+        },
+        {
+          "baby": "controller.animation.villager.baby"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.villager.v1.0"
+      ]
+    }
+  }
+}
