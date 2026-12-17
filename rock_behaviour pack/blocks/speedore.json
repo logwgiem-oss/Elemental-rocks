@@ -1,0 +1,46 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "rock:speedore",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "rock_speedore_up"
+        },
+        "down": {
+          "texture": "rock_speedore_down"
+        },
+        "north": {
+          "texture": "rock_speedore_north"
+        },
+        "south": {
+          "texture": "rock_speedore_south"
+        },
+        "east": {
+          "texture": "rock_speedore_east"
+        },
+        "west": {
+          "texture": "rock_speedore_west"
+        }
+      },
+      "minecraft:loot": "loot_tables/blocks/rock_speedore.json",
+      "minecraft:light_emission": 12,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 10
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 0,
+        "destroy_chance_modifier": 0
+      }
+    }
+  }
+}

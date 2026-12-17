@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "rock:ghost_table"
+    },
+    "components": {
+      "minecraft:geometry": "geometry.humanoid",
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": false,
+      "minecraft:light_emission": 0,
+      "minecraft:crafting_table": {
+        "table_name": "Crafting",
+        "crafting_tags": [
+          "crafting_table"
+        ]
+      }
+    }
+  }
+}
