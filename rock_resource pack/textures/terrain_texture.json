@@ -16,20 +16,35 @@
     },
     "rock_speedore_south": {
       "textures": [
-        "textures/blocks/lightning"
+        "textures/blocks/lightiningrock"
       ]
     },
     "rock_speedore_north": {
       "textures": [
-        "textures/blocks/lightning"
+        "textures/blocks/lightiningrock"
       ]
     },
     "rock_speedore_west": {
       "textures": [
-        "textures/blocks/lightning"
+        "textures/blocks/lightiningrock"
       ]
     },
     "rock_speedore_east": {
+      "textures": [
+        "textures/blocks/lightiningrock"
+      ]
+    },
+    "rock_fireore": {
+      "textures": [
+        "textures/blocks/fire"
+      ]
+    },
+    "rock_waterore": {
+      "textures": [
+        "textures/blocks/lightiningrock"
+      ]
+    },
+    "rock_airore": {
       "textures": [
         "textures/blocks/lightning"
       ]
