@@ -1,0 +1,1 @@
+/effect @a[hasitem={item=rock:speedrock,location=slot.weapon.offhand}] speed 2 1 true

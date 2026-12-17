@@ -1,0 +1,1 @@
+effect @a[hasitem={item=rock:healing_rock,location=slot.weapon.offhand}] regeneration 10 100 true

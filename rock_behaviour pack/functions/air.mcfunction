@@ -1,0 +1,1 @@
+effect @a[hasitem={item=rock:airrock,location=slot.weapon.offhand}] jump_boost 10 50 true

@@ -1,0 +1,1 @@
+effect @a[hasitem={item=rock:airrock,location=slot.weapon.offhand}] slow_falling 10 60 true
