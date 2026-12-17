@@ -25,6 +25,21 @@
     },
     "healing_rock": {
       "textures": "textures/items/heart"
+    },
+    "craftingrock": {
+      "textures": "textures/items/crafting_rock"
+    },
+    "elemental_helmet": {
+      "textures": "textures/items/airrock"
+    },
+    "elemental_chestplate": {
+      "textures": "textures/items/fire"
+    },
+    "elemental_leggings": {
+      "textures": "textures/items/waterrock"
+    },
+    "elemental_boots": {
+      "textures": "textures/items/speedrock"
     }
   }
 }
