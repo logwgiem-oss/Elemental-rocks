@@ -1,0 +1,30 @@
+{
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rock": {
+      "textures": "textures/items/custom_rock"
+    },
+    "fire_rock": {
+      "textures": "textures/items/fire"
+    },
+    "waterrock": {
+      "textures": "textures/items/waterrock"
+    },
+    "lavarock": {
+      "textures": "textures/items/lavarock"
+    },
+    "speedingot": {
+      "textures": "textures/items/speed_ingot"
+    },
+    "airrock": {
+      "textures": "textures/items/airrock"
+    },
+    "speedrock": {
+      "textures": "textures/items/speedrock"
+    },
+    "healing_rock": {
+      "textures": "textures/items/heart"
+    }
+  }
+}
