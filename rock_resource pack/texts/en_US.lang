@@ -1,0 +1,12 @@
+item.spawn_egg.entity.rock:rockthrow.name=Rockthrow Spawn Egg
+item.rock:rock=Rock
+item.rock:speedrock=Speedrock
+tile.rock:speedore.name=Speedore
+item.rock:speedingot=Speedingot
+item.rock:healing_rock=Healing Rock
+item.rock:fire_rock=Fire Rock
+item.rock:lavarock=Lavarock
+item.rock:waterrock=Waterrock
+item.rock:airrock=Airrock
+item.spawn_egg.entity.rock:trader.name=Trader Spawn Egg
+item.spawn_egg.entity.rock:trade.name=Trade Spawn Egg
