@@ -12,7 +12,7 @@
       "textures": "textures/items/waterrock"
     },
     "lavarock": {
-      "textures": "textures/items/fire_gem"
+      "textures": "textures/items/fire"
     },
     "speedingot": {
       "textures": "textures/items/speedrock"
@@ -30,16 +30,16 @@
       "textures": "textures/items/earth_crystal"
     },
     "elemental_helmet": {
-      "textures": "textures/items/air_gem"
+      "textures": "textures/items/airrock"
     },
     "elemental_chestplate": {
-      "textures": "textures/items/fire_gem"
+      "textures": "textures/items/fire"
     },
     "elemental_leggings": {
-      "textures": "textures/items/water_gem"
+      "textures": "textures/items/waterrock"
     },
     "elemental_boots": {
-      "textures": "textures/items/lightning_gem"
+      "textures": "textures/items/speedrock"
     },
     "earth_gem": {
       "textures": "textures/items/earth_crystal"
