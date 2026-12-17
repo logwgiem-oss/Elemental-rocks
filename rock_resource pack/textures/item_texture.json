@@ -3,52 +3,52 @@
   "texture_name": "atlas.items",
   "texture_data": {
     "rock": {
-      "textures": "textures/items/earth_crystal"
+      "textures": "textures/items/earth_gem"
     },
     "fire_rock": {
-      "textures": "textures/items/fire"
+      "textures": "textures/items/fire_gem"
     },
     "waterrock": {
-      "textures": "textures/items/waterrock"
+      "textures": "textures/items/water_gem"
     },
     "lavarock": {
-      "textures": "textures/items/fire"
+      "textures": "textures/items/fire_gem"
     },
     "speedingot": {
-      "textures": "textures/items/speedrock"
+      "textures": "textures/items/lightning_gem"
     },
     "airrock": {
-      "textures": "textures/items/airrock"
+      "textures": "textures/items/air_gem"
     },
     "speedrock": {
-      "textures": "textures/items/speedrock"
+      "textures": "textures/items/lightning_gem"
     },
     "healing_rock": {
-      "textures": "textures/items/nature_crystal"
+      "textures": "textures/items/nature_gem"
     },
     "craftingrock": {
-      "textures": "textures/items/earth_crystal"
+      "textures": "textures/items/earth_gem"
     },
     "elemental_helmet": {
-      "textures": "textures/items/airrock"
+      "textures": "textures/items/air_gem"
     },
     "elemental_chestplate": {
-      "textures": "textures/items/fire"
+      "textures": "textures/items/fire_gem"
     },
     "elemental_leggings": {
-      "textures": "textures/items/waterrock"
+      "textures": "textures/items/water_gem"
     },
     "elemental_boots": {
-      "textures": "textures/items/speedrock"
+      "textures": "textures/items/lightning_gem"
     },
     "earth_gem": {
-      "textures": "textures/items/earth_crystal"
+      "textures": "textures/items/earth_gem"
     },
     "ice_gem": {
       "textures": "textures/items/ice_crystal"
     },
     "nature_gem": {
-      "textures": "textures/items/nature_crystal"
+      "textures": "textures/items/nature_gem"
     }
   }
 }
