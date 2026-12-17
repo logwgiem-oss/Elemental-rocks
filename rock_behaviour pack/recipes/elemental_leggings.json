@@ -1,0 +1,37 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:elemental_leggings"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ABC",
+      "D D",
+      "E E"
+    ],
+    "key": {
+      "A": {
+        "item": "rock:airrock"
+      },
+      "B": {
+        "item": "rock:earth_gem"
+      },
+      "C": {
+        "item": "rock:ice_gem"
+      },
+      "D": {
+        "item": "rock:nature_gem"
+      },
+      "E": {
+        "item": "rock:healing_rock"
+      }
+    },
+    "result": {
+      "item": "rock:elemental_leggings",
+      "count": 1
+    }
+  }
+}

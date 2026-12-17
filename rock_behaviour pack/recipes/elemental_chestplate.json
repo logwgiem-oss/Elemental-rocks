@@ -1,0 +1,37 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:elemental_chestplate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "A A",
+      "BCD",
+      "DED"
+    ],
+    "key": {
+      "A": {
+        "item": "rock:fire_rock"
+      },
+      "B": {
+        "item": "rock:waterrock"
+      },
+      "C": {
+        "item": "rock:earth_gem"
+      },
+      "D": {
+        "item": "rock:ice_gem"
+      },
+      "E": {
+        "item": "rock:nature_gem"
+      }
+    },
+    "result": {
+      "item": "rock:elemental_chestplate",
+      "count": 1
+    }
+  }
+}

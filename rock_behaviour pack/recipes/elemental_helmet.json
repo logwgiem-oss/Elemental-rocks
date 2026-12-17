@@ -1,0 +1,33 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:elemental_helmet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ABC",
+      "D D"
+    ],
+    "key": {
+      "A": {
+        "item": "rock:airrock"
+      },
+      "B": {
+        "item": "rock:earth_gem"
+      },
+      "C": {
+        "item": "rock:ice_gem"
+      },
+      "D": {
+        "item": "rock:nature_gem"
+      }
+    },
+    "result": {
+      "item": "rock:elemental_helmet",
+      "count": 1
+    }
+  }
+}
