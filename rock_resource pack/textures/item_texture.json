@@ -49,15 +49,6 @@
     },
     "nature_gem": {
       "textures": "textures/items/nature_gem"
-    },
-    "fire_gem": {
-      "textures": "textures/items/fire_gem"
-    },
-    "water_gem": {
-      "textures": "textures/items/water_gem"
-    },
-    "lightning_gem": {
-      "textures": "textures/items/lightning_gem"
     }
   }
 }
