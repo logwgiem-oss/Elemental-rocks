@@ -1,12 +1,12 @@
 {
   "format_version": 2,
   "header": {
-    "description": "",
+    "description": "Elemental Rocks behavior pack",
     "name": "ROCK",
     "uuid": "9a1f3094-3126-3740-b5db-d4d13c8018ac",
     "version": [
       1,
-      0,
+      1,
       0
     ],
     "min_engine_version": [
@@ -22,7 +22,7 @@
       "uuid": "7a97b80a-9861-32d3-affb-4241fcbb55ea",
       "version": [
         1,
-        0,
+        1,
         0
       ]
     }
