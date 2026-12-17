@@ -48,6 +48,21 @@
       "textures": [
         "textures/blocks/lightning"
       ]
+    },
+    "rock_earthore": {
+      "textures": [
+        "textures/blocks/earth_ore"
+      ]
+    },
+    "rock_iceore": {
+      "textures": [
+        "textures/blocks/ice_ore"
+      ]
+    },
+    "rock_natureore": {
+      "textures": [
+        "textures/blocks/nature_ore"
+      ]
     }
   }
 }

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "rock:make_nature_gem"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " C ",
+      "C C",
+      " C "
+    ],
+    "key": {
+      "C": {
+        "item": "rock:nature_gem"
+      }
+    },
+    "result": {
+      "item": "rock:nature_gem",
+      "count": 1
+    }
+  }
+}

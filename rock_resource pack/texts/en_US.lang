@@ -1,1 +1,6 @@
-item.rock:earth_gem=Earth Gem\nitem.rock:ice_gem=Ice Gem\nitem.rock:nature_gem=Nature Gem\n
+tile.rock:earthore.name=Earth Gem Ore
+tile.rock:iceore.name=Ice Gem Ore
+tile.rock:natureore.name=Nature Gem Ore
+item.rock:earth_gem=Earth Gem
+item.rock:ice_gem=Ice Gem
+item.rock:nature_gem=Nature Gem

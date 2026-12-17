@@ -21,10 +21,10 @@
       "textures": "textures/items/air_gem"
     },
     "speedrock": {
-      "textures": "textures/items/speed_gem"
+      "textures": "textures/items/lightning_gem"
     },
     "healing_rock": {
-      "textures": "textures/items/healing_gem"
+      "textures": "textures/items/nature_crystal"
     },
     "craftingrock": {
       "textures": "textures/items/crafting_rock"
@@ -39,7 +39,7 @@
       "textures": "textures/items/water_gem"
     },
     "elemental_boots": {
-      "textures": "textures/items/speed_gem"
+      "textures": "textures/items/lightning_gem"
     },
     "earth_gem": {
       "textures": "textures/items/earth_crystal"
