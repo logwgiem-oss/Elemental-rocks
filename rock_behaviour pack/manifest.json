@@ -6,7 +6,7 @@
     "uuid": "9a1f3094-3126-3740-b5db-d4d13c8018ac",
     "version": [
       1,
-      1,
+      2,
       0
     ],
     "min_engine_version": [
@@ -22,9 +22,21 @@
       "uuid": "7a97b80a-9861-32d3-affb-4241fcbb55ea",
       "version": [
         1,
-        1,
+        2,
         0
       ]
+    },
+    {
+      "description": "Element selection and gem powers",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b2c71f18-2d11-4c87-9c1d-9e6b4c1a2f31",
+      "version": [
+        1,
+        2,
+        0
+      ],
+      "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
@@ -35,6 +47,14 @@
         0,
         0
       ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
     }
   ],
   "metadata": {

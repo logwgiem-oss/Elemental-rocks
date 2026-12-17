@@ -6,40 +6,49 @@
       "textures": "textures/items/custom_rock"
     },
     "fire_rock": {
-      "textures": "textures/items/fire"
+      "textures": "textures/items/fire_gem"
     },
     "waterrock": {
-      "textures": "textures/items/waterrock"
+      "textures": "textures/items/water_gem"
     },
     "lavarock": {
-      "textures": "textures/items/lavarock"
+      "textures": "textures/items/lava_gem"
     },
     "speedingot": {
       "textures": "textures/items/speed_ingot"
     },
     "airrock": {
-      "textures": "textures/items/airrock"
+      "textures": "textures/items/air_gem"
     },
     "speedrock": {
-      "textures": "textures/items/speedrock"
+      "textures": "textures/items/speed_gem"
     },
     "healing_rock": {
-      "textures": "textures/items/heart"
+      "textures": "textures/items/healing_gem"
     },
     "craftingrock": {
       "textures": "textures/items/crafting_rock"
     },
     "elemental_helmet": {
-      "textures": "textures/items/airrock"
+      "textures": "textures/items/air_gem"
     },
     "elemental_chestplate": {
-      "textures": "textures/items/fire"
+      "textures": "textures/items/fire_gem"
     },
     "elemental_leggings": {
-      "textures": "textures/items/waterrock"
+      "textures": "textures/items/water_gem"
     },
     "elemental_boots": {
-      "textures": "textures/items/speedrock"
+      "textures": "textures/items/speed_gem"
+    },
+    "earth_gem": {
+      "textures": "textures/items/earth_crystal"
+    },
+    "ice_gem": {
+      "textures": "textures/items/ice_crystal"
+    },
+    "nature_gem": {
+      "textures": "textures/items/nature_crystal"
     }
   }
 }
